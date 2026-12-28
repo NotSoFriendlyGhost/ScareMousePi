@@ -1,0 +1,22 @@
+[project]
+name = "scaremouse"
+version = "1.0.0"
+description = "Touchscreen interface for measuring the acoustic startle reflex in mice"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.8",
+    "openpyxl>=3.1",
+    "pyserial>=3.5",
+    "sounddevice>=0.4.6",
+    "soundfile>=0.12",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
