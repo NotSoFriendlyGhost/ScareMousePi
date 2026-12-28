@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.idea/
+.DS_Store
+
+# Recordings stay out of the repository
+*.xlsx
+*.wav
